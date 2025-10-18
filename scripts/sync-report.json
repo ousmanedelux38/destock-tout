@@ -1,0 +1,35 @@
+{
+  "changes": [
+    {
+      "from": "/assets/Airun Désodorisant Spray.jpg",
+      "to": "/assets/Airun Désodorisant Spray.jpg",
+      "reason": "normalized match"
+    },
+    {
+      "from": "/assets/L'Oréal Elseve Color Vive.jpg",
+      "to": "/assets/L'Oréal Elseve Color Vive.jpg",
+      "reason": "normalized match"
+    },
+    {
+      "from": "/assets/Ushuaïa Délassant Lavande.jpg",
+      "to": "/assets/Ushuaïa Délassant Lavande.jpg",
+      "reason": "normalized match"
+    },
+    {
+      "from": "/assets/Ushuaïa Vanille.jpg",
+      "to": "/assets/Ushuaïa Vanille.jpg",
+      "reason": "normalized match"
+    },
+    {
+      "from": "/assets/Ushuaïa Hydratant.jpg",
+      "to": "/assets/Ushuaïa Hydratant.jpg",
+      "reason": "normalized match"
+    },
+    {
+      "from": "/assets/Instituto Español Avena.jpg",
+      "to": "/assets/Instituto Español Avena.jpg",
+      "reason": "normalized match"
+    }
+  ],
+  "outPath": "/Users/yann/Downloads/DestockTout/src/data/products.updated.ts"
+}
