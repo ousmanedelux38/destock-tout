@@ -3,7 +3,7 @@ import { companyInfo } from '../data/products';
 import { formatPrice } from './formatters';
 
 export const generateWhatsAppMessage = (cart: CartItem[], total: number): string => {
-  let message = 'Bonjour DESTOCK MAX,\n\n';
+  let message = 'Bonjour DESTOCK TOUT,\n\n';
   message += 'Je souhaite passer commande pour les articles suivants :\n\n';
   message += '━━━━━━━━━━━━━━━━━━━━━━━━\n';
   message += '*📦 MA COMMANDE*\n';
